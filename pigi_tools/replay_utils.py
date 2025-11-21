@@ -180,9 +180,9 @@ def load_replay_conf(conf_path, **kwargs):
             c['height'] = 1080
             c['light_conf'] = dict(direction=np.asarray([0, -1, 0]), intensity=np.asarray([1, 1, 1]))
 
-    if c['save_observation_mp4']:
-        c['save_mp4'] = False
-        c['save_gif'] = True
+    # if c['save_observation_mp4']:
+    #     c['save_mp4'] = False
+    #     c['save_gif'] = True
 
     for k, v in kwargs.items():
         c[k] = v
